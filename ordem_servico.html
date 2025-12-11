@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordem de Serviço - Lavanderia</title>
+    <link rel="stylesheet" href="ordem_servico.css">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Lavanderia Automatizada</h1>
+        
+        <div class="cliente-info">
+            <label for="cliente">Cliente:</label>
+            <input type="text" id="cliente" placeholder="Nome do Cliente" required>
+            
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" placeholder="(XX) XXXXX-XXXX" required>
+        </div>
+        
+        <h2>Peças e Serviços</h2>
+        
+        <div class="adicionar-item">
+            <div>
+                <label for="tipo-peca">Tipo da Peça:</label>
+                <input type="text" id="tipo-peca" list="lista-tipos" placeholder="Ex: Camisa, Calça, Toalha" required>
+                <datalist id="lista-tipos">
+                    <option value="Camisa">
+                    <option value="Calça">
+                    <option value="Toalha">
+                    <option value="Roupa Delicada">
+                </datalist>
+            </div>
+            <div>
+                <label for="servico-desejado">Serviço:</label>
+                <select id="servico-desejado" required>
+                    <option value="" disabled selected>Selecione um Serviço</option>
+                    <option value="lavar">Lavar - R$ 10.00</option>
+                    <option value="secar">Secar - R$5.00</option>
+                    <option value="passar">Passar - R$15.00</option>
+                    <option value="pacote-completo">Pacote Completo - R$25.00</option>
+                </select>
+            </div>
+            <button type="button" id="btn-adicionar">Adicionar Peça</button>
+        </div>
+
+        <table id="tabela-pecas">
+            <thead>
+                <tr>
+                    <th>Tipo</th>
+                    <th>Serviço</th>
+                    <th>Preço (R$)</th>
+                    <th>Ação</th>
+                </tr>
+            </thead>
+            <tbody id="lista-itens">
+                </tbody>
+        </table>
+        
+        <div class="finalizacao">
+            <div class="total-area">
+                <label>Total:</label>
+                <span id="total-valor">R$ 0,00</span>
+            </div>
+            <button type="button" 
+        </div>
+    </div>
+    <script src="ordem_servico.js"></script>
+</body>
+</html>
